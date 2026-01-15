@@ -1,0 +1,9 @@
+# Escludi file temporanei di iTerm2
+iterm2/AppSupport/
+iterm2/sockets/
+
+# Escludi i dati sensibili di GitHub CLI
+gh/hosts.yml
+
+# Escludi file di sistema macOS
+.DS_Store
